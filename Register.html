@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Registration Form</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        @import url("https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;500;600;700&display=swap");
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Poppins", sans-serif;
+        }
+        
+        body {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 40px;
+            background: white;
+        }
+        
+        .wrapper {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 50px;
+            background: #fff;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            max-width: 2800px;
+            width: 100%;
+            height: 800px;
+        }
+        
+        .container {
+            max-width: 500px;
+            width: 100%;
+            flex: 1;
+        }
+        
+        .container header {
+            font-size: 1.5rem;
+            color: #333;
+            font-weight: 600;
+            text-align: center;
+        }
+        
+        .form {
+            margin-top: 5px;
+        }
+        
+        .input-box {
+            width: 100%;
+            margin-top: 15px;
+        }
+        
+        .input-box label {
+            color: #333;
+            font-size: 1rem;
+        }
+        
+        .input-box input,
+        .select-box select {
+            width: 100%;
+            height: 50px;
+            font-size: 1rem;
+            padding: 0 10px;
+            border: 1px solid #ddd;
+            border-radius: 6px;
+            outline: none;
+            color: #555;
+        }
+        
+        .form .column {
+            display: flex;
+            gap: 15px;
+        }
+        
+        .form button {
+            width: 100%;
+            height: 55px;
+            color: #fff;
+            font-size: 1.1rem;
+            border: none;
+            cursor: pointer;
+            background: orange;
+            border-radius: 6px;
+            margin-top: 20px;
+            transition: 0.3s;
+        }
+        
+        .form button:hover {
+            background: #613cd7;
+        }
+        
+        .image-box {
+            width: 100%;
+            max-width: 600px;
+            height: 800px;
+            flex: 1.5;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        
+        .image-box img {
+            width: 100%;
+            height: 800px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+        
+        @media screen and (max-width: 900px) {
+            .wrapper {
+                flex-direction: column;
+                align-items: center;
+                height: auto;
+            }
+            
+            .image-box {
+                max-width: 100%;
+                height: auto;
+            }
+        }
+    </style>
+</head>
+<body>
+    <section class="wrapper">
+        <div class="container">
+            <header>Registration Form</header>
+            <form action="Registercontroller" enctype="multipart/form-data" method="post" class="form">
+                <div class="column">
+                    <div class="input-box">
+                        <label>First Name</label>
+                        <input type="text" name="firstname" placeholder="Enter first name" required>
+                    </div>
+                    <div class="input-box">
+                        <label>Last Name</label>
+                        <input type="text" name="lastname" placeholder="Enter last name" required>
+                    </div>
+                </div>
+                <div class="column">
+                    <div class="input-box">
+                        <label>Email</label>
+                        <input type="text" name="email" placeholder="Enter email" required>
+                    </div>
+                    <div class="input-box">
+                        <label>Password</label>
+                        <input type="password" name="password" placeholder="Enter password" required>
+                    </div>
+                </div>
+                <div class="column">
+                    <div class="input-box">
+                        <label>Date of birth</label>
+                        <input type="text" name="DOB" placeholder="Enter DOB" required>
+                    </div>
+                    <div class="input-box">
+                        <label>Contact</label>
+                        <input type="number" name="mobile" placeholder="Enter mobile no" required>
+                    </div>
+                </div>
+                <div class="input-box">
+                    <label>Gender</label>
+                    <select name="gender" required>
+                        <option value="male">Male</option>
+                        <option value="female">Female</option>
+                        <option value="others">Others</option>
+                    </select>
+                </div>
+                <div class="input-box">
+                    <label>Location</label>
+                    <input type="text" name="Loc" placeholder="Enter location" required>
+                </div>
+                <div class="input-box">
+                    <label>Pincode</label>
+                    <input type="number" name="Pincode" placeholder="Enter pin" required>
+                </div>
+                <div class="input-box">
+                    <label>Profile</label>
+                    <input type="file" name="Profile" accept="image/*" required>
+                </div>
+                <button type="submit">Submit</button>
+            </form>
+            <p>Login now <a href="Login.html">Login</a></p>
+        </div>
+        <div class="image-box">
+            <img src="img/Untitled design.jpg" alt="Registration Image">
+        </div>
+    </section>
+</body>
+</html>
